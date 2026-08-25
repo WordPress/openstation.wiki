@@ -27,12 +27,9 @@
 - [Using openstation from your own plugin](use-from-a-plugin)
 
 **Migration notes**
-- [Migration — windowManager.open() is async in 0.8.4](migration-0.8.4-async-windowmanager)
 - [Migration: built-in activity channels move to the os/ namespace](migration-activity-channels)
-- [Migration — AI scoped to comment spam + native-search assistant (0.9.1)](migration-ai-comment-only)
-- [Migration: AI Copilot moves to WordPress 7.0 Connectors](migration-ai-connectors)
 - [Migration: window, wallpaper and widget bundles load on demand](migration-lazy-window-scripts)
-- [Migration — the navigation model (1.2.0)](migration-navigation)
+- [Migration — the navigation model](migration-navigation)
 - [Migration: a native window's tabs move to the window chrome](migration-window-tabs)
 
 **[Examples](Examples)**

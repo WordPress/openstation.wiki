@@ -107,5 +107,6 @@
 - [Window slots](example-window-slot)
 - [Window themes](example-window-theme)
 - [Native window with bundle-bound config](example-window-with-config)
+- [Place something where the user can reach it — wp.os.workArea](example-work-area)
 
 </details>

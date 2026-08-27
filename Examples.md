@@ -78,6 +78,7 @@ defined( 'ABSPATH' ) || exit;
 - [Build a feed reader without the bookkeeping — `wp.os.createInfiniteList()`](example-infinite-list)
 - [Connect to an external service via OAuth — `openstation_register_oauth_relay()`](example-oauth-relay)
 - [Share state across multi-bundle plugins — `wp.os.createSharedStore()`](example-shared-store)
+- [Place something where the user can reach it — `wp.os.workArea`](example-work-area)
 - [Track who's around — `wp.os.presence`](example-presence)
 - [Surface a custom "Install as App" button](example-pwa-install)
 - [Send a notification — `wp.os.notify()`](example-notify)

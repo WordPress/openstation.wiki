@@ -30,6 +30,7 @@
 - [Migration: built-in activity channels move to the os/ namespace](migration-activity-channels)
 - [Migration: window, wallpaper and widget bundles load on demand](migration-lazy-window-scripts)
 - [Migration — the navigation model](migration-navigation)
+- [Migration — the shell boots from its own screen](migration-shell-screen)
 - [Migration: a native window's tabs move to the window chrome](migration-window-tabs)
 - [Migration — WordPress package globals are no longer ambient](migration-wp-package-globals)
 

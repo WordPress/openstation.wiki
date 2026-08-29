@@ -90,6 +90,7 @@
 - [Register a widget](example-register-widget)
 - [Related entities — extend the title bar's "Related" menu](example-related-entities)
 - [The native-window render ctx](example-render-ctx)
+- [Revisions in their own window — extend or redirect "View revisions"](example-revisions)
 - [Programmatic folder sharing](example-share-folder)
 - [Share state across multi-bundle plugins — wp.os.createSharedStore()](example-shared-store)
 - [Example: loading spinner](example-spinner)

@@ -35,6 +35,7 @@ defined( 'ABSPATH' ) || exit;
 - [Register a custom window reveal (Experimental)](example-window-reveal)
 - [Window links — relate windows and restyle the ties (Experimental)](example-window-links)
 - [Related entities — extend the title bar's "Related" menu (Experimental)](example-related-entities)
+- [Revisions in their own window — extend or redirect "View revisions" (Experimental)](example-revisions)
 - [Add a row to a window's ⋯ menu (Experimental)](example-window-action)
 - [React to a window being set free onto the real desktop (Experimental)](example-desktop-host)
 - [Inject data into `openStationConfig`](example-inject-shell-config)

@@ -35,6 +35,7 @@
 - [Migration — the navigation model](migration-navigation)
 - [Migration — the Recycle Bin becomes an App Framework app](migration-recycle-bin-app)
 - [Migration — the shell boots from its own screen](migration-shell-screen)
+- [Migration — Station Home becomes an App Framework app](migration-station-home-app)
 - [Migration: a native window's tabs move to the window chrome](migration-window-tabs)
 - [Migration — WP Explorer becomes the my-wordpress app](migration-wp-explorer-app)
 - [Migration — WordPress package globals are no longer ambient](migration-wp-package-globals)

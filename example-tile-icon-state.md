@@ -122,4 +122,4 @@ So `setArt` has no equivalent of the "show 0 while my window is active" recipe i
 - [`dock-badge.md`](example-dock-badge), counts rather than states
 - [`../event-driven-framework.md`](event-driven-framework), the mental model
 - [JavaScript Reference, `setArt`](javascript-reference#setart--stable)
-- In-tree: [`src/recycle-bin/icon-state.ts`](https://github.com/WordPress/openstation/blob/trunk/src/recycle-bin/icon-state.ts)
+- In-tree: [`src/desktop-files/recycle-bin-icon-state.ts`](https://github.com/WordPress/openstation/blob/trunk/src/desktop-files/recycle-bin-icon-state.ts)

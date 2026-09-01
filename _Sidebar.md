@@ -20,6 +20,7 @@
 - [JavaScript Reference](javascript-reference)
 - [The Living Tree — algorithm definition](living-tree-algorithm)
 - [Mio](mio)
+- [Multisite](multisite)
 - [Native Windows & Framework Interop](native-windows-proposal)
 - [Plugin compatibility layer](plugin-compat-layer)
 - [Progressive Web App (PWA)](pwa)

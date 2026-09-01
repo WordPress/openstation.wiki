@@ -73,6 +73,7 @@
 - [Restyle and drive Mio](example-mio-customization)
 - [Add an action that works on a whole selection](example-multi-selection-action)
 - [WP Explorer — custom post types and their folder](example-my-wordpress-cpt-section)
+- [WP Explorer — add a column to the list view](example-my-wordpress-list-column)
 - [Add an action button to a WP Explorer preview pane](example-my-wordpress-media-action)
 - [Example: native Posts window](example-native-posts)
 - [Example: native window with tabs](example-native-window-with-tabs)

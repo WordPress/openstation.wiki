@@ -20,6 +20,7 @@ defined( 'ABSPATH' ) || exit;
 - [React to window events](example-react-to-window-events)
 - [WP Explorer — add a preview-pane action button](example-my-wordpress-media-action)
 - [WP Explorer — custom post types and their folder](example-my-wordpress-cpt-section)
+- [WP Explorer — add a column to the list view](example-my-wordpress-list-column)
 - [Accept drops on your desktop icon](example-tile-drop-handler)
 - [Add an action that works on a whole selection](example-multi-selection-action)
 - [Window lifecycle hooks (one subscriber per state)](example-window-lifecycle)

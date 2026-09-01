@@ -13,6 +13,7 @@
 - [Dock customization — two registries, one mental model](dock-customization)
 - [The event-driven framework](event-driven-framework)
 - [Files on the Desktop](files-on-desktop)
+- [Fleet OAuth](fleet-oauth)
 - [Folder sharing](folder-sharing)
 - [Getting Started](getting-started)
 - [Hooks Reference](hooks-reference)

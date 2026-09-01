@@ -58,6 +58,7 @@ defined( 'ABSPATH' ) || exit;
 - [Layout primitives (body → panel → row → col)](example-layout-primitives)
 - [`<os-flyout>` — sliding edge-anchored panel](example-os-flyout)
 - [Render a data table — filters, sticky columns, sub-tables](example-data-table)
+- [Ship a window as an `.os.php` app — state, actions, chrome, no JavaScript (Experimental)](example-os-app)
 - [Loading spinner — presets and color overrides](example-spinner)
 - [Progress bar — determinate, indeterminate, tones](example-progress-bar)
 - [Window loading state — spinner overlay + ready signal](example-window-loading)

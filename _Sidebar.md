@@ -5,6 +5,7 @@
 - [Releasing openstation](RELEASE)
 - [Agents security model](agents-security)
 - [API Index](api-index)
+- [The App Framework — a window in one PHP file](app-framework)
 - [Architecture](architecture)
 - [Bridge protocol — wiring overview](bridge-protocol)
 - [&lt;os-*&gt; component reference](components-reference)
@@ -29,10 +30,12 @@
 
 **Migration notes**
 - [Migration: built-in activity channels move to the os/ namespace](migration-activity-channels)
+- [Migration — Code Blue becomes an App Framework app](migration-code-blue-app)
 - [Migration: window, wallpaper and widget bundles load on demand](migration-lazy-window-scripts)
 - [Migration — the navigation model](migration-navigation)
 - [Migration — the shell boots from its own screen](migration-shell-screen)
 - [Migration: a native window's tabs move to the window chrome](migration-window-tabs)
+- [Migration — WP Explorer becomes the my-wordpress app](migration-wp-explorer-app)
 - [Migration — WordPress package globals are no longer ambient](migration-wp-package-globals)
 
 **[Examples](Examples)**
@@ -75,6 +78,7 @@
 - [Customize note → post conversion](example-notes-convert-to-post)
 - [Send a notification](example-notify)
 - [OAuth relay — connect to an external service](example-oauth-relay)
+- [Ship a window as an .os.php app](example-os-app)
 - [OS-file drop](example-os-file-drop)
 - [&lt;os-flyout&gt; — window-scoped sliding card](example-os-flyout)
 - [Plugins window — extras](example-plugins-window-extras)

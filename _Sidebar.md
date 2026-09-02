@@ -33,6 +33,7 @@
 - [Migration — Code Blue becomes an App Framework app](migration-code-blue-app)
 - [Migration: window, wallpaper and widget bundles load on demand](migration-lazy-window-scripts)
 - [Migration — the navigation model](migration-navigation)
+- [Migration — OpenStation Preferences becomes an App Framework app](migration-os-settings-app)
 - [Migration — the Recycle Bin becomes an App Framework app](migration-recycle-bin-app)
 - [Migration — the shell boots from its own screen](migration-shell-screen)
 - [Migration — Station Home becomes an App Framework app](migration-station-home-app)

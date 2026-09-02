@@ -27,6 +27,7 @@
 - [Progressive Web App (PWA)](pwa)
 - [Station Home](station-home)
 - [Using openstation from your own plugin](use-from-a-plugin)
+- [Workspaces](workspaces)
 
 **Migration notes**
 - [Migration: built-in activity channels move to the os/ namespace](migration-activity-channels)
@@ -119,5 +120,6 @@
 - [Window themes](example-window-theme)
 - [Native window with bundle-bound config](example-window-with-config)
 - [Place something where the user can reach it — wp.os.workArea](example-work-area)
+- [Ship a workspace template](example-workspace-preset)
 
 </details>

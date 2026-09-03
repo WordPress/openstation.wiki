@@ -18,6 +18,7 @@ defined( 'ABSPATH' ) || exit;
 - [Replace the dock rail entirely](example-dock-rail-renderer)
 - [Gate OpenStation by role](example-gate-by-role)
 - [React to window events](example-react-to-window-events)
+- [Pin your app to the phone tab bar, and react to the mode](example-mobile-tab-bar)
 - [WP Explorer — add a preview-pane action button](example-my-wordpress-media-action)
 - [WP Explorer — custom post types and their folder](example-my-wordpress-cpt-section)
 - [WP Explorer — add a column to the list view](example-my-wordpress-list-column)

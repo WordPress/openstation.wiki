@@ -25,6 +25,7 @@ The full surface is documented in [`javascript-reference.md`](javascript-referen
 | `HOOKS` | `typeof HOOKS` *(typed hook-name constants)* | Stable |
 | `hooks` | `wp.hooks` bridge | Stable |
 | `saveSession` | `() => void` | Stable |
+| [`mode`](mobile) | `{ get, getPreference, getBreakpoints, isMobile, subscribe }` *(the responsive mode: `desktop \| tablet \| mobile`)* | Experimental |
 | `registerWindowAction` / `unregisterWindowAction` / `listWindowActions` | `( def: WindowActionDef ) => void` *(rows in every window's ⋯ menu, as verbs or checkboxes; `label`/`icon`/`isVisible`/`checked` may be per-window functions)* | Experimental |
 | [`electron`](desktop-host) | `ElectronAdapterApi` *(set a window free into a real OS window; published by the Electron Adapter extension, absent in a browser)* | Experimental |
 
@@ -268,6 +269,7 @@ Every event bubbles from `document`. See [`javascript-reference.md`](javascript-
 | `os-window-content-loaded` | Stable |
 | `os-window-focused` | Stable |
 | `os-window-blurred` | Stable |
+| [`os-mode-changed`](mobile) | Experimental |
 | `os-window-child-blocked` | Stable |
 | `os-window-closing` | Stable |
 | `os-window-closed` | Stable |

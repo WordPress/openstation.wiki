@@ -90,4 +90,6 @@ defined( 'ABSPATH' ) || exit;
 - [Show a banner at the top of a window — `openstation_register_window_notice()`](example-window-notice)
 - [Catch files dragged in from the host OS — `os.drop.*`](example-os-file-drop)
 
+- [Observe safely aborted stored-file cleanup](example-storage-cleanup-diagnostics)
+
 If your use case isn't here, check [Hooks Reference](hooks-reference) and [JavaScript Reference](javascript-reference) — everything we fire is documented there.

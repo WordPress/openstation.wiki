@@ -9,6 +9,7 @@
 - [Architecture](architecture)
 - [Bridge protocol — wiring overview](bridge-protocol)
 - [&lt;os-*&gt; component reference](components-reference)
+- [Data model — where OpenStation keeps its data](data-model)
 - [Native Desktop Host — *Experimental*](desktop-host)
 - [Desktop themes](desktop-themes)
 - [Dock customization — two registries, one mental model](dock-customization)
@@ -24,6 +25,7 @@
 - [Mobile — the phone layer](mobile)
 - [Multisite](multisite)
 - [Native Windows & Framework Interop](native-windows-proposal)
+- [OpenStation Network](network)
 - [Plugin compatibility layer](plugin-compat-layer)
 - [Progressive Web App (PWA)](pwa)
 - [Station Home](station-home)
@@ -43,6 +45,9 @@
 - [Migration: a native window's tabs move to the window chrome](migration-window-tabs)
 - [Migration — WP Explorer becomes the my-wordpress app](migration-wp-explorer-app)
 - [Migration — WordPress package globals are no longer ambient](migration-wp-package-globals)
+
+**More**
+- [Native workspaces — dark desktop](screenshots-native-workspaces)
 
 **[Examples](Examples)**
 <details><summary>All examples</summary>

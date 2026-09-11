@@ -39,6 +39,7 @@
 - [Migration — Posts, Pages, Users, User Edit, Plugins and Comments become App Framework apps](migration-list-apps)
 - [Migration — the navigation model](migration-navigation)
 - [Migration — OpenStation Preferences becomes an App Framework app](migration-os-settings-app)
+- [Performance settings move to Extended options](migration-performance-options)
 - [Presence storage migration](migration-presence-storage)
 - [Migration — the Recycle Bin becomes an App Framework app](migration-recycle-bin-app)
 - [Migration — the shell boots from its own screen](migration-shell-screen)

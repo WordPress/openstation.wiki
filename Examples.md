@@ -46,6 +46,7 @@ defined( 'ABSPATH' ) || exit;
 - [Register a wallpaper (CSS + canvas)](example-register-wallpaper)
 - [Register a game — launcher tile, scoreboard, challenges (Experimental)](example-register-game)
 - [Restyle and drive Mio (Experimental)](example-mio-customization)
+- [Register a window companion (Experimental)](example-mio-window-assistant)
 - [Register a widget — polling, storage, canvas charts](example-register-widget)
 - [Add an opt-in card to Station Home](example-station-home-card)
 - [Register a desktop icon (Jorvy)](example-register-icon)
@@ -93,3 +94,5 @@ defined( 'ABSPATH' ) || exit;
 - [Observe safely aborted stored-file cleanup](example-storage-cleanup-diagnostics)
 
 If your use case isn't here, check [Hooks Reference](hooks-reference) and [JavaScript Reference](javascript-reference) — everything we fire is documented there.
+
+- [Repairable form edits with MIO](example-mio-form-editing) — Experimental: structured validation, revisioned operations, status reconciliation, large-document history and receipt-bound Preview buttons.

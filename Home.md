@@ -65,3 +65,7 @@ If you are **building a plugin** that interacts with the desktop shell — opens
 ## Reporting breakage
 
 If a documented hook behaves differently than what's written here, that is a bug in either the code or the docs. Open an issue or PR. Do not work around it silently — the docs are source of truth for plugin authors.
+
+- **[Window-scoped MIO](mio-window-assistant)** — Experimental. Opt-in residency, linked Markdown help, private chainable actions and memory-only themed chat. [Preferences help example](https://github.com/WordPress/openstation/blob/trunk/apps/os-settings/help/index.md).
+
+- [Repairable form edits with MIO](example-mio-form-editing) — Experimental: structured validation, revisioned operations, status reconciliation, large-document history and receipt-bound Preview buttons.

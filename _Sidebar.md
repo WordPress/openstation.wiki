@@ -36,6 +36,7 @@
 **Migration notes**
 - [Migration: built-in activity channels move to the os/ namespace](migration-activity-channels)
 - [Migration — Code Blue becomes an App Framework app](migration-code-blue-app)
+- [Migration — AI comment scoring leaves core](migration-comments-ai-scoring)
 - [Migration: window, wallpaper and widget bundles load on demand](migration-lazy-window-scripts)
 - [Migration — Posts, Pages, Users, User Edit, Plugins and Comments become App Framework apps](migration-list-apps)
 - [Migration — the navigation model](migration-navigation)

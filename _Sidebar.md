@@ -59,6 +59,7 @@
 - [AI Agents — extend and invoke from a plugin](example-agents)
 - [wp.os.ai.ask() — programmatic AI Copilot](example-ai-ask)
 - [Tune the AI model config](example-ai-model-config)
+- [App layout recipes](example-app-layouts)
 - [Custom arrange-menu action](example-arrange-action)
 - [Open a child window its owner can't cover](example-child-windows)
 - [Style a specific admin page inside the iframe](example-chromeless-style-override)

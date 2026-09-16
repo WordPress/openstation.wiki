@@ -70,3 +70,7 @@ If a documented hook behaves differently than what's written here, that is a bug
 - **[Window-scoped MIO](mio-window-assistant)** — Experimental. Opt-in residency, linked Markdown help, private chainable actions and memory-only themed chat. [Preferences help example](https://github.com/WordPress/openstation/blob/trunk/apps/os-settings/help/index.md).
 
 - [Repairable form edits with MIO](example-mio-form-editing) — Experimental: structured validation, revisioned operations, status reconciliation, large-document history and receipt-bound Preview buttons.
+
+## App layout containers
+
+[App layout recipes](example-app-layouts) — **Stable** app frame, resizable split panes, and responsive grid/span extensions. Includes dashboard, settings, list/detail and editor/preview examples.

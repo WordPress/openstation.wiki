@@ -59,6 +59,7 @@ defined( 'ABSPATH' ) || exit;
 - [Iframe-initiated window opens — open/talk to a sibling window from inside a chromeless iframe](example-iframe-initiated-window)
 - [Native window with tabs (auto-swap pattern)](example-native-window-with-tabs)
 - [Use `<os-*>` components from a plugin that ships as a zip](example-load-components)
+- [App layouts: dashboard grids, scrolling settings, list/detail and editor/preview](example-app-layouts) — Stable
 - [Layout primitives (body → panel → row → col)](example-layout-primitives)
 - [`<os-flyout>` — sliding edge-anchored panel](example-os-flyout)
 - [Render a data table — filters, sticky columns, sub-tables](example-data-table)

@@ -8047,3 +8047,7 @@ first in-page navigation. See
 - [Examples — Window controls](example-window-controls)
 - [Examples — Window slots](example-window-slot)
 - [Examples — Custom window chrome (Experimental)](example-custom-chrome)
+
+## `os-split-change` — Stable
+
+`<os-split>` emits a bubbling, composed CustomEvent after a committed pointer or keyboard resize, with `detail: { position: number }`. Position is the start pane percentage of usable space, excluding the divider. Programmatic attributes, automatic resizing and cancelled drags emit no event. The App Framework accepts `os-on="os-split-change"` and treats it as the natural `os-split` event; actions receive `position`. The component does not persist layout. See [app layout recipes](example-app-layouts) for keyboard behavior, bounds and responsive panes.

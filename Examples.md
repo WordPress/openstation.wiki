@@ -26,7 +26,6 @@ defined( 'ABSPATH' ) || exit;
 - [Add an action that works on a whole selection](example-multi-selection-action)
 - [Window lifecycle hooks (one subscriber per state)](example-window-lifecycle)
 - [Open a child window its owner can't cover](example-child-windows)
-- [Custom arrange-menu action](example-arrange-action)
 - [Ship a workspace template](example-workspace-preset)
 - [Style a specific admin page inside the iframe](example-chromeless-style-override)
 - [Window themes — per-window CSS variables](example-window-theme)

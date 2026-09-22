@@ -96,3 +96,5 @@ defined( 'ABSPATH' ) || exit;
 If your use case isn't here, check [Hooks Reference](hooks-reference) and [JavaScript Reference](javascript-reference) — everything we fire is documented there.
 
 - [Repairable form edits with MIO](example-mio-form-editing) — Experimental: structured validation, revisioned operations, status reconciliation, large-document history and receipt-bound Preview buttons.
+
+- [Edit a mixed-field record](example-form-record-editor) — collect, populate and reset scalar, boolean and tag fields through one form API.

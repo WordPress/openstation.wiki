@@ -76,6 +76,7 @@
 - [Decorate the dock without forking the renderer](example-dock-decoration-hooks)
 - [Replace the dock rail entirely](example-dock-rail-renderer)
 - [Retune the Drafts widget's AI writing assistant](example-drafts-ai-suggestions)
+- [Edit a record with one form values map](example-form-record-editor)
 - [Gate OpenStation by role](example-gate-by-role)
 - [Iframe-initiated window opens](example-iframe-initiated-window)
 - [Build a feed reader without the bookkeeping](example-infinite-list)

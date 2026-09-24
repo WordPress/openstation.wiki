@@ -51,7 +51,7 @@ defined( 'ABSPATH' ) || exit;
 - [Register a desktop icon (Jorvy)](example-register-icon)
 - [Register a slash-command for the AI palette](example-register-command)
 - [Programmatic AI Copilot — `wp.os.ai.ask()`](example-ai-ask)
-- [Tune the AI model config (tokens, temperature, reasoning)](example-ai-model-config)
+- [Tune the AI model config (model, tokens, reasoning)](example-ai-model-config)
 - [AI Agents — extend and invoke from a plugin](example-agents)
 - [Retune the Drafts widget's AI writing assistant (Experimental)](example-drafts-ai-suggestions)
 - [Connect to a window — title-bar button + iframe pub/sub](example-connect-to-window)

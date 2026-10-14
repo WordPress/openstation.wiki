@@ -28,6 +28,7 @@
 - [Native Windows & Framework Interop](native-windows-proposal)
 - [OpenStation Network](network)
 - [Plugin compatibility layer](plugin-compat-layer)
+- [Pulse Monitor](pulse-monitor)
 - [Progressive Web App (PWA)](pwa)
 - [Station Home](station-home)
 - [Using openstation from your own plugin](use-from-a-plugin)

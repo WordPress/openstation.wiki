@@ -52,6 +52,7 @@
 - [Migration — WordPress package globals are no longer ambient](migration-wp-package-globals)
 
 **More**
+- [Readme translations](readme-translations)
 - [Native workspaces — dark desktop](screenshots-native-workspaces)
 
 **[Examples](Examples)**

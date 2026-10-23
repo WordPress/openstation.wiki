@@ -69,7 +69,6 @@ defined( 'ABSPATH' ) || exit;
 - [Native windows — overview + render-callback contract](example-native-windows)
 - [Native window with bundle-bound config (REST URLs, nonces)](example-window-with-config)
 - [The render `ctx` — `signal`, `onResize`, `onHide`, `onShow`, `markLoading`/`markReady`](example-render-ctx)
-- [Open a file in the Code editor (deep-link from any window)](example-code-editor-open)
 - [Cross-window devtools — instrumentation primitives](example-devtools-instrumentation)
 - [Extend the Trash](example-recycle-bin)
 - [Content changes — live-refresh every window listing your type](example-content-changes)

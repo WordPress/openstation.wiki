@@ -65,7 +65,6 @@
 - [Open a child window its owner can't cover](example-child-windows)
 - [Style a specific admin page inside the iframe](example-chromeless-style-override)
 - [Code Blue — register your plugin's log file](example-code-blue-log-source)
-- [Open a file in the Code editor (deep-link from any window)](example-code-editor-open)
 - [Connect to a window — title-bar button + iframe pub/sub](example-connect-to-window)
 - [Content changes — live-refresh every window listing your type](example-content-changes)
 - [Custom window chrome (Experimental)](example-custom-chrome)

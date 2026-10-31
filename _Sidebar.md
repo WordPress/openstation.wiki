@@ -30,6 +30,7 @@
 - [Plugin compatibility layer](plugin-compat-layer)
 - [Pulse Monitor](pulse-monitor)
 - [Progressive Web App (PWA)](pwa)
+- [The Software Factory](software-factory)
 - [Station Home](station-home)
 - [Using openstation from your own plugin](use-from-a-plugin)
 - [Workspaces](workspaces)
